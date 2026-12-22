@@ -8,8 +8,8 @@ An exploratory data analysis of the 71 pets in Oldschool RuneScape (OSRS) as of 
 
 ## Some Findings
 
-- **Skilling pets are the most common type of pet** (median population 132,010 vs 34,402 for boss pets), even though they take longer to acquire on average.
-- **Population is inversely proportional with progression category:** Earlygame pets have the highest median population (64,358) and Lategame the lowest (15,540), though Endgame pets are an outlier, with its median being close to Midgame.
+- **Skilling pets are the most commonly owned type of pet** (median population 132,010 vs 34,402 for boss pets), even though they take longer to acquire on average.
+- **Population tends to decrease with progression category:** Earlygame pets have the highest median population (64,358) and Lategame the lowest (15,540), though Endgame pets are an outlier, with its median being close to Midgame.
 - **Expected time to acquire is a poor predictor of population** (linear regression on log population, R² ≈ 0.015).
 - **Boostable pets tend to be quicker to obtain:** in a logistic regression, each extra hour of expected time lowers the odds of a pet being boostable by about 1.4% (p ≈ 0.036).
 - **Some events (such as bot bans) can be extracted from anomalous trends:** Pet Snakeling's population drops twice, matching mass bans of gold-farming bots.
